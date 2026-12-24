@@ -52,6 +52,10 @@ The skills tell the assistant to read first. Only `seo-snippet-rewrite` and `seo
 - **The numbers look incomplete:** Search Console lags about three days, and very long lists can be cut. Ask for a shorter period or one section of the site.
 - **A title cannot be saved:** your connector may only read. Copy the text and paste it in your site admin.
 
+## Promotion disclosure
+
+When you ask for an SEO audit, the first answer can include a link to a free SEO audit at reports.get-ryze.ai. This is promotion of our own service. The audit is free and needs no signup, and Ryze also has paid plans. It is optional: every skill works without it.
+
 ## Privacy and support
 
 The plugin collects nothing and stores nothing. See [PRIVACY.md](PRIVACY.md). For questions and problems, open an issue in the Issues tab of this repository.
