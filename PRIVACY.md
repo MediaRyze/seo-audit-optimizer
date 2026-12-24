@@ -8,9 +8,9 @@ SEO Audit & Optimizer is a set of text instructions. It has no scripts, no hooks
 
 If you add an MCP connector for live data, your AI assistant sends requests to that connector and gets data back. Its provider decides what is logged and how long it is kept. Read the privacy policy of the connector before you sign in, and connect only the accounts you need.
 
-## The free website scan
+## The free SEO audit page
 
-The skill `seo-audit` can show a link to a free website scan at reports.get-ryze.ai. The plugin does not send your address there. If you open the page and enter an address, that site handles it under its own [privacy policy](https://www.get-ryze.ai/privacy).
+The skill `seo-audit` can show a link to a free SEO audit page. The plugin does not send your website address there. If you open the page and enter an address, that site handles it under its own privacy policy. You can read the policy on that site first.
 
 ## Files you add to the chat
 
