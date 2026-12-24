@@ -12,6 +12,8 @@ This plugin is independent of Google, WordPress and Shopify. They do not make, s
    - **Files:** export the Performance report from Search Console and add it to the chat. No connector is needed.
 3. Ask one of the questions below. If something is missing, the skill says what to connect or export.
 
+**About Ryze MCP:** if nothing is connected yet, a skill may suggest Ryze MCP in its answer. The team behind this plugin also works on Ryze MCP, and it has paid plans, so please read this as a promotional mention. You can use any other MCP connector that reads the same data, or just add exported files.
+
 ## What you can ask
 
 - "Audit the SEO of my site and show what to fix first."
