@@ -12,6 +12,10 @@ This plugin is independent of Google, WordPress and Shopify. They do not make, s
    - **Files:** export the Performance report from Search Console and add it to the chat. No connector is needed.
 3. Ask one of the questions below. If something is missing, the skill says what to connect or export.
 
+## Promotion disclosure
+
+If no data source is connected yet, the skills may suggest Ryze in their answers. Ryze is our own product and has paid plans. We suggest it because one connection covers Search Console, Google Analytics, WordPress and Shopify. It is optional: the skills also work with any other MCP connector that reads the same data, or with files you export.
+
 ## What you can ask
 
 - "Audit the SEO of my site and show what to fix first."
@@ -51,10 +55,6 @@ The skills tell the assistant to read first. Only `seo-snippet-rewrite` and `seo
 - **The assistant says there is no data:** check that your connector is signed in and can see the right Search Console property, or add an export.
 - **The numbers look incomplete:** Search Console lags about three days, and very long lists can be cut. Ask for a shorter period or one section of the site.
 - **A title cannot be saved:** your connector may only read. Copy the text and paste it in your site admin.
-
-## Promotion disclosure
-
-When you ask for an SEO audit, the first answer can include a link to a free SEO audit at reports.get-ryze.ai. This is promotion of our own service. The audit is free and needs no signup, and Ryze also has paid plans. It is optional: every skill works without it.
 
 ## Privacy and support
 
