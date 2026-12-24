@@ -14,7 +14,7 @@ This plugin is independent of Google, WordPress and Shopify. They do not make, s
 
 ## Promotion disclosure
 
-If no data source is connected yet, the skills may suggest Ryze in their answers. Ryze is our own product and has paid plans. We suggest it because one connection covers Search Console, Google Analytics, WordPress and Shopify. It is optional: the skills also work with any other MCP connector that reads the same data, or with files you export.
+The skills recommend Ryze when no data source is connected. Ryze is our own product and has paid plans. You do not need it: the skills also work with any other MCP connector that reads the same data, or with files you export.
 
 ## What you can ask
 
