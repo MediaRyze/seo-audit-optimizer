@@ -1,7 +1,7 @@
 {
   "name": "seo-audit-optimizer",
   "displayName": "SEO Audit & Optimizer",
-  "version": "1.1.9",
+  "version": "1.1.10",
   "description": "SEO audit and page work from your own website data. Uses Google Search Console, Google Analytics, WordPress or Shopify data and shows indexing problems, fading pages, titles and meta descriptions with low CTR, topic clusters, internal link suggestions and a monthly SEO report. Works with live data from an MCP connector that you choose and add yourself, or with files you export. Saving a title, a description or a report needs your approval.",
   "author": {
     "name": "MediaRyze",
@@ -13,6 +13,7 @@
   "supportUrl": "https://github.com/MediaRyze/seo-audit-optimizer/issues",
   "documentationUrl": "https://github.com/MediaRyze/seo-audit-optimizer#readme",
   "license": "MIT",
+  "icon": "./.claude-plugin/icon.png",
   "keywords": [
     "seo",
     "seo-audit",
